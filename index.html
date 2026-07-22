@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iqra Rasheed Khan — Flutter Developer & BS Information Technology Student. Building modern mobile apps with Flutter.">
+  <title>Iqra Rasheed Khan | Flutter Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-animation" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <canvas id="particles"></canvas>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">IK<span class="gold">.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+      <h1 class="hero-name animate-fade-up delay-1">Iqra Rasheed Khan</h1>
+      <p class="hero-title animate-fade-up delay-2">Flutter Developer & BS Information Technology Student</p>
+      <p class="hero-tagline animate-fade-up delay-3">Building Modern Mobile Apps with Flutter</p>
+      <div class="hero-buttons animate-fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-scroll animate-fade-up delay-5">
+        <a href="#about" aria-label="Scroll to about section">
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Passionate About Mobile Development</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-image-frame">
+            <div class="about-placeholder">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="about-image-accent"></div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>I am a passionate <strong>Flutter Developer</strong> with experience in creating responsive mobile applications, modern UI designs, Firebase Authentication, CRUD operations, and API integration.</p>
+          <p>I also create social media designs and edit short promotional videos, blending technical skills with creative expression to deliver polished digital experiences.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">11+</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Months Internship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">What I Work With</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fab fa-flutter"></i></div>
+          <h3>Flutter Development</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Dart Programming</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-mobile-screen"></i></div>
+          <h3>Mobile UI Design</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-fire"></i></div>
+          <h3>Firebase Authentication</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>CRUD Operations</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-plug"></i></div>
+          <h3>API Integration</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-film"></i></div>
+          <h3>Video Editing</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-palette"></i></div>
+          <h3>Social Media Design</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-file-word"></i></div>
+          <h3>Microsoft Office</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h3>Basic Python</h3>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Basic Kali Linux</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Professional Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">December 2024 – March 2025</span>
+            <h3>Flutter Developer Intern</h3>
+            <h4>iWorld Tech Hub</h4>
+            <p>Worked on Flutter UI development, Firebase Authentication, CRUD operations, and API integration while contributing to real-world mobile applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+      </div>
+
+        <details class="project-group" open>
+          <summary>Bicoin Crypto App</summary>
+          <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project1.jpeg" alt="Bicoin - Splash Screen">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Splash Screen</h3>
+            <p>Bicoin App screen showcasing the splash screen interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project2.jpeg" alt="Bicoin - Registration Flow">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Registration Flow</h3>
+            <p>Bicoin App screen showcasing the registration flow interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project3.jpeg" alt="Bicoin - Dashboard Overview">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Dashboard Overview</h3>
+            <p>Bicoin App screen showcasing the dashboard overview interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project4.jpeg" alt="Bicoin - Crypto Wallet">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Crypto Wallet</h3>
+            <p>Bicoin App screen showcasing the crypto wallet interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project5.jpeg" alt="Bicoin - Market Trends">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Market Trends</h3>
+            <p>Bicoin App screen showcasing the market trends interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project6.jpeg" alt="Bicoin - Exchange Currency">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Exchange Currency</h3>
+            <p>Bicoin App screen showcasing the exchange currency interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project7.jpeg" alt="Bicoin - Transaction History">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Transaction History</h3>
+            <p>Bicoin App screen showcasing the transaction history interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project8.jpeg" alt="Bicoin - User Profile">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>User Profile</h3>
+            <p>Bicoin App screen showcasing the user profile interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project9.jpeg" alt="Bicoin - App Settings">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>App Settings</h3>
+            <p>Bicoin App screen showcasing the app settings interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project10.jpeg" alt="Bicoin - Notifications">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Notifications</h3>
+            <p>Bicoin App screen showcasing the notifications interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project11.jpeg" alt="Bicoin - Secure Login">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Secure Login</h3>
+            <p>Bicoin App screen showcasing the secure login interface with a modern dark theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/Bicoin/project12.jpeg" alt="Bicoin - Logout Screen">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Logout Screen</h3>
+            <p>Bicoin App screen showcasing the logout screen interface with a modern dark theme.</p>
+          </div>
+        </article>
+        </div></details>
+        <details class="project-group">
+          <summary>EeZee Tow Roadside Assistance</summary>
+          <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project13.jpeg" alt="EeZee Tow - Splash Screen">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Splash Screen</h3>
+            <p>EeZee Tow App interface showing the splash screen feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project14.jpeg" alt="EeZee Tow - User Login">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>User Login</h3>
+            <p>EeZee Tow App interface showing the user login feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project15.jpeg" alt="EeZee Tow - Request Tow Truck">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Request Tow Truck</h3>
+            <p>EeZee Tow App interface showing the request tow truck feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project16.jpeg" alt="EeZee Tow - Live Tracking">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Live Tracking</h3>
+            <p>EeZee Tow App interface showing the live tracking feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project17.jpeg" alt="EeZee Tow - Payment Summary">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Payment Summary</h3>
+            <p>EeZee Tow App interface showing the payment summary feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project18.jpeg" alt="EeZee Tow - Driver Profile">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Driver Profile</h3>
+            <p>EeZee Tow App interface showing the driver profile feature with a clean light theme.</p>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image">
+            <img src="images/projects/EeZee Tow/project19.jpeg" alt="EeZee Tow - Success Confirmation">
+            <div class="project-overlay">
+              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Success Confirmation</h3>
+            <p>EeZee Tow App interface showing the success confirmation feature with a clean light theme.</p>
+          </div>
+        </article>
+        </div></details>
+
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section class="section certificates" id="certificates">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Certificates</span>
+        <h2 class="section-title">Achievements & Certifications</h2>
+      </div>
+      <div class="certificates-grid">
+        <div class="certificate-card reveal">
+          <img src="images/certificates/certificate1.jpeg" alt="Android App Developer Certificate" class="certificate-image" />
+          <h3>Android App Developer</h3>
+          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">2nd Position - SZABIST ZABTech</p>
+        </div>
+        <div class="certificate-card reveal">
+          <img src="images/certificates/certificate2.jpeg" alt="IT Exhibition Certificate" class="certificate-image" />
+          <h3>IT Exhibition</h3>
+          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">3rd Talent Festival 2023 - GCU</p>
+        </div>
+        <div class="certificate-card reveal">
+          <img src="images/certificates/certificate3.jpeg" alt="FEM Know Your Rights Workshop Certificate" class="certificate-image" />
+          <h3>FEM Workshop</h3>
+          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">Global UGRAD Pakistan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Gallery</span>
+        <h2 class="section-title">App Screenshots Collection</h2>
+        <p class="section-subtitle">A diverse showcase of mobile UI designs</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot1.jpeg" alt="Meetown Trips" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Meetown Trips</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot2.jpeg" alt="Meetown Profile" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Meetown Profile</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot3.jpeg" alt="Flight Booking" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Flight Booking</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot4.jpeg" alt="Social Feed" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Social Feed</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot5.jpeg" alt="Chat Interface" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Chat Interface</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot6.jpeg" alt="Music Player" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Music Player</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot7.jpeg" alt="Fitness Tracker" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Fitness Tracker</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot8.jpeg" alt="Food Delivery" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Food Delivery</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot9.jpeg" alt="Smart Home Control" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Smart Home Control</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot10.jpeg" alt="Weather Widget" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Weather Widget</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot11.jpeg" alt="Task Manager" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Task Manager</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot12.jpeg" alt="E-commerce Shop" class="gallery-img">
+            <div class="gallery-hover">
+              <span>E-commerce Shop</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot13.jpeg" alt="Calendar View" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Calendar View</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot14.jpeg" alt="Video Call" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Video Call</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot15.jpeg" alt="Reading App" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Reading App</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot16.jpeg" alt="Travel Itinerary" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Travel Itinerary</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot17.jpeg" alt="Analytics Dashboard" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Analytics Dashboard</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot18.jpeg" alt="Photo Editor" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Photo Editor</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot19.jpeg" alt="Recipe App" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Recipe App</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot20.jpeg" alt="Language Learning" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Language Learning</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-placeholder">
+            <img src="images/gallery/screenshot21.jpeg" alt="Settings Panel" class="gallery-img">
+            <div class="gallery-hover">
+              <span>Settings Panel</span>
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">Ready to collaborate on your next mobile project?</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-text">Feel free to reach out for freelance opportunities, internships, or just a friendly chat about Flutter development.</p>
+          <div class="contact-links">
+            <a href="mailto:iqrakhanzai10@email.com" class="contact-item" title="Email">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">iqrakhanzai10@email.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/iqra-khan-39aba1373/" target="_blank" rel="noopener noreferrer" class="contact-item" title="LinkedIn">
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">https://www.linkedin.com/in/iqra-khan-39aba1373/</span>
+              </div>
+            </a>
+            <a href="https://github.com/iqrakhan100" target="_blank" rel="noopener noreferrer" class="contact-item" title="GitHub">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">https://github.com/iqrakhan100</span>
+              </div>
+            </a>
+            <a href="https://wa.me/923116799414" target="_blank" rel="noopener noreferrer" class="contact-item" title="WhatsApp">
+              <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">+92 311 6799414</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 Iqra Rasheed Khan. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/iqra-rasheed-khan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/iqra-rasheed-khan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="Gallery preview" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+      <span class="lightbox-counter" id="lightboxCounter"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
