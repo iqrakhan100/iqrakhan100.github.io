@@ -50,11 +50,13 @@
     <div class="container hero-content">
       <p class="hero-greeting animate-fade-up">Hello, I'm</p>
       <h1 class="hero-name animate-fade-up delay-1">Iqra Rasheed Khan</h1>
-      <p class="hero-title animate-fade-up delay-2">Flutter Developer & BS Information Technology Student</p>
+      <h2 class="hero-title animate-fade-up delay-2">
+        <span class="typed-text"></span><span class="cursor typing">&nbsp;</span>
+      </h2>
       <p class="hero-tagline animate-fade-up delay-3">Building Modern Mobile Apps with Flutter</p>
       <div class="hero-buttons animate-fade-up delay-4">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+        <a href="Iqra_Rasheed_Khan_CV.pdf" download="Iqra_Rasheed_Khan_CV.pdf" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
       </div>
       <div class="hero-scroll animate-fade-up delay-5">
         <a href="#about" aria-label="Scroll to about section">
@@ -73,28 +75,28 @@
       </div>
       <div class="about-grid">
         <div class="about-image reveal">
-          <div class="about-image-frame">
-            <div class="about-placeholder">
-              <i class="fas fa-user"></i>
+          <div class="about-profile-card">
+            <div class="profile-img-container">
+              <img src="images/placeholder.jpg" alt="Iqra Rasheed Khan" onerror="this.src='https://via.placeholder.com/400x500/1e1e2f/fbbf24?text=Profile+Image'">
             </div>
             <div class="about-image-accent"></div>
           </div>
         </div>
         <div class="about-text reveal">
-          <p>I am a passionate <strong>Flutter Developer</strong> with experience in creating responsive mobile applications, modern UI designs, Firebase Authentication, CRUD operations, and API integration.</p>
+          <p class="lead-text">I am a passionate <strong>Flutter Developer</strong> with experience in creating responsive mobile applications, modern UI designs, Firebase Authentication, CRUD operations, and API integration.</p>
           <p>I also create social media designs and edit short promotional videos, blending technical skills with creative expression to deliver polished digital experiences.</p>
           <div class="about-stats">
             <div class="stat">
-              <span class="stat-number">4+</span>
+              <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
               <span class="stat-label">Projects</span>
             </div>
             <div class="stat">
-              <span class="stat-number">11+</span>
+              <span class="stat-number" data-target="11">0</span><span class="stat-plus">+</span>
               <span class="stat-label">Skills</span>
             </div>
             <div class="stat">
-              <span class="stat-number">3</span>
-              <span class="stat-label">Months Internship</span>
+              <span class="stat-number" data-target="3">0</span><span class="stat-plus">M</span>
+              <span class="stat-label">Internship</span>
             </div>
           </div>
         </div>
@@ -106,53 +108,81 @@
   <section class="section skills" id="skills">
     <div class="container">
       <div class="section-header reveal">
-        <span class="section-label">Skills</span>
-        <h2 class="section-title">What I Work With</h2>
+        <span class="section-label">Expertise</span>
+        <h2 class="section-title">My Skills</h2>
       </div>
       <div class="skills-grid">
         <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fab fa-flutter"></i></div>
-          <h3>Flutter Development</h3>
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fab fa-flutter"></i></div>
+            <h3>Flutter</h3>
+            <span class="skill-percentage">90%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="90%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-code"></i></div>
-          <h3>Dart Programming</h3>
+        <div class="skill-card reveal delay-1">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fas fa-code"></i></div>
+            <h3>Dart</h3>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="85%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-mobile-screen"></i></div>
-          <h3>Mobile UI Design</h3>
+        <div class="skill-card reveal delay-2">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fas fa-fire"></i></div>
+            <h3>Firebase</h3>
+            <span class="skill-percentage">80%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="80%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-fire"></i></div>
-          <h3>Firebase Authentication</h3>
+        <div class="skill-card reveal delay-3">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fas fa-plug"></i></div>
+            <h3>REST API</h3>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="85%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-database"></i></div>
-          <h3>CRUD Operations</h3>
+        <div class="skill-card reveal delay-4">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fas fa-palette"></i></div>
+            <h3>UI Design</h3>
+            <span class="skill-percentage">75%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="75%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-plug"></i></div>
-          <h3>API Integration</h3>
+        <div class="skill-card reveal delay-5">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fas fa-film"></i></div>
+            <h3>Video Editing</h3>
+            <span class="skill-percentage">70%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="70%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-film"></i></div>
-          <h3>Video Editing</h3>
+        <div class="skill-card reveal delay-6">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fab fa-microsoft"></i></div>
+            <h3>Microsoft Office</h3>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="85%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-palette"></i></div>
-          <h3>Social Media Design</h3>
+        <div class="skill-card reveal delay-7">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <h3>Python</h3>
+            <span class="skill-percentage">60%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="60%"></div></div>
         </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-file-word"></i></div>
-          <h3>Microsoft Office</h3>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fab fa-python"></i></div>
-          <h3>Basic Python</h3>
-        </div>
-        <div class="skill-card reveal">
-          <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
-          <h3>Basic Kali Linux</h3>
+        <div class="skill-card reveal delay-8">
+          <div class="skill-header">
+            <div class="skill-icon"><i class="fab fa-linux"></i></div>
+            <h3>Kali Linux</h3>
+            <span class="skill-percentage">50%</span>
+          </div>
+          <div class="skill-progress-bg"><div class="skill-progress-fill" data-width="50%"></div></div>
         </div>
       </div>
     </div>
@@ -186,245 +216,77 @@
         <h2 class="section-title">Featured Work</h2>
       </div>
 
-        <details class="project-group" open>
-          <summary>Bicoin Crypto App</summary>
-          <div class="projects-grid">
+      <div class="featured-projects">
+        <!-- Project 1: Bicoin -->
+        <article class="featured-project-card reveal">
+          <div class="project-slider-container">
+            <div class="project-slider" id="slider-bicoin">
+              <img src="images/projects/Bicoin/project1.jpeg" alt="Bicoin - Splash Screen" class="active">
+              <img src="images/projects/Bicoin/project2.jpeg" alt="Bicoin - Registration Flow">
+              <img src="images/projects/Bicoin/project3.jpeg" alt="Bicoin - Dashboard Overview">
+              <img src="images/projects/Bicoin/project4.jpeg" alt="Bicoin - Crypto Wallet">
+              <img src="images/projects/Bicoin/project5.jpeg" alt="Bicoin - Market Trends">
+              <img src="images/projects/Bicoin/project6.jpeg" alt="Bicoin - Exchange Currency">
+              <img src="images/projects/Bicoin/project7.jpeg" alt="Bicoin - Transaction History">
+              <img src="images/projects/Bicoin/project8.jpeg" alt="Bicoin - User Profile">
+              <img src="images/projects/Bicoin/project9.jpeg" alt="Bicoin - App Settings">
+              <img src="images/projects/Bicoin/project10.jpeg" alt="Bicoin - Notifications">
+              <img src="images/projects/Bicoin/project11.jpeg" alt="Bicoin - Secure Login">
+              <img src="images/projects/Bicoin/project12.jpeg" alt="Bicoin - Logout Screen">
+            </div>
+            <button class="slider-btn prev-btn" data-target="slider-bicoin"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next-btn" data-target="slider-bicoin"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots" id="dots-bicoin"></div>
+          </div>
+          <div class="project-details">
+            <h3>Bicoin Crypto App</h3>
+            <p>A comprehensive cryptocurrency application featuring a modern dark theme. Includes functionalities for wallet management, live market trends, currency exchange, and secure transactions.</p>
+            <div class="project-tech-badges">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Firebase</span>
+              <span>REST API</span>
+              <span>Crypto API</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
 
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project1.jpeg" alt="Bicoin - Splash Screen">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
+        <!-- Project 2: EeZee Tow -->
+        <article class="featured-project-card reveal delay-2">
+          <div class="project-slider-container">
+            <div class="project-slider" id="slider-eezee">
+              <img src="images/projects/EeZee Tow/project13.jpeg" alt="EeZee Tow - Splash Screen" class="active">
+              <img src="images/projects/EeZee Tow/project14.jpeg" alt="EeZee Tow - User Login">
+              <img src="images/projects/EeZee Tow/project15.jpeg" alt="EeZee Tow - Request Tow Truck">
+              <img src="images/projects/EeZee Tow/project16.jpeg" alt="EeZee Tow - Live Tracking">
+              <img src="images/projects/EeZee Tow/project17.jpeg" alt="EeZee Tow - Payment Summary">
+              <img src="images/projects/EeZee Tow/project18.jpeg" alt="EeZee Tow - Driver Profile">
+              <img src="images/projects/EeZee Tow/project19.jpeg" alt="EeZee Tow - Success Confirmation">
+            </div>
+            <button class="slider-btn prev-btn" data-target="slider-eezee"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next-btn" data-target="slider-eezee"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots" id="dots-eezee"></div>
+          </div>
+          <div class="project-details">
+            <h3>EeZee Tow Roadside Assistance</h3>
+            <p>An on-demand roadside assistance app with a clean light theme. Features include live tracking, tow truck requests, driver profiles, and secure payment summaries.</p>
+            <div class="project-tech-badges">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Google Maps API</span>
+              <span>Firebase</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
             </div>
           </div>
-          <div class="project-info">
-            <h3>Splash Screen</h3>
-            <p>Bicoin App screen showcasing the splash screen interface with a modern dark theme.</p>
-          </div>
         </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project2.jpeg" alt="Bicoin - Registration Flow">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Registration Flow</h3>
-            <p>Bicoin App screen showcasing the registration flow interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project3.jpeg" alt="Bicoin - Dashboard Overview">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Dashboard Overview</h3>
-            <p>Bicoin App screen showcasing the dashboard overview interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project4.jpeg" alt="Bicoin - Crypto Wallet">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Crypto Wallet</h3>
-            <p>Bicoin App screen showcasing the crypto wallet interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project5.jpeg" alt="Bicoin - Market Trends">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Market Trends</h3>
-            <p>Bicoin App screen showcasing the market trends interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project6.jpeg" alt="Bicoin - Exchange Currency">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Exchange Currency</h3>
-            <p>Bicoin App screen showcasing the exchange currency interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project7.jpeg" alt="Bicoin - Transaction History">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Transaction History</h3>
-            <p>Bicoin App screen showcasing the transaction history interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project8.jpeg" alt="Bicoin - User Profile">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>User Profile</h3>
-            <p>Bicoin App screen showcasing the user profile interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project9.jpeg" alt="Bicoin - App Settings">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>App Settings</h3>
-            <p>Bicoin App screen showcasing the app settings interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project10.jpeg" alt="Bicoin - Notifications">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Notifications</h3>
-            <p>Bicoin App screen showcasing the notifications interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project11.jpeg" alt="Bicoin - Secure Login">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Secure Login</h3>
-            <p>Bicoin App screen showcasing the secure login interface with a modern dark theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/Bicoin/project12.jpeg" alt="Bicoin - Logout Screen">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Logout Screen</h3>
-            <p>Bicoin App screen showcasing the logout screen interface with a modern dark theme.</p>
-          </div>
-        </article>
-        </div></details>
-        <details class="project-group">
-          <summary>EeZee Tow Roadside Assistance</summary>
-          <div class="projects-grid">
-
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project13.jpeg" alt="EeZee Tow - Splash Screen">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Splash Screen</h3>
-            <p>EeZee Tow App interface showing the splash screen feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project14.jpeg" alt="EeZee Tow - User Login">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>User Login</h3>
-            <p>EeZee Tow App interface showing the user login feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project15.jpeg" alt="EeZee Tow - Request Tow Truck">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Request Tow Truck</h3>
-            <p>EeZee Tow App interface showing the request tow truck feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project16.jpeg" alt="EeZee Tow - Live Tracking">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Live Tracking</h3>
-            <p>EeZee Tow App interface showing the live tracking feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project17.jpeg" alt="EeZee Tow - Payment Summary">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Payment Summary</h3>
-            <p>EeZee Tow App interface showing the payment summary feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project18.jpeg" alt="EeZee Tow - Driver Profile">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Driver Profile</h3>
-            <p>EeZee Tow App interface showing the driver profile feature with a clean light theme.</p>
-          </div>
-        </article>
-        <article class="project-card reveal">
-          <div class="project-image">
-            <img src="images/projects/EeZee Tow/project19.jpeg" alt="EeZee Tow - Success Confirmation">
-            <div class="project-overlay">
-              <button type="button" class="btn btn-primary btn-sm project-view-btn"><i class="fas fa-expand"></i> View Screenshot</button>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Success Confirmation</h3>
-            <p>EeZee Tow App interface showing the success confirmation feature with a clean light theme.</p>
-          </div>
-        </article>
-        </div></details>
-
+      </div>
     </div>
   </section>
 
@@ -437,19 +299,28 @@
       </div>
       <div class="certificates-grid">
         <div class="certificate-card reveal">
-          <img src="images/certificates/certificate1.jpeg" alt="Android App Developer Certificate" class="certificate-image" />
+          <div class="cert-image-wrapper">
+            <img src="images/certificates/certificate1.jpeg" alt="Android App Developer Certificate" class="certificate-image lightbox-trigger" />
+            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
           <h3>Android App Developer</h3>
-          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">2nd Position - SZABIST ZABTech</p>
+          <p class="cert-meta">2nd Position - SZABIST ZABTech</p>
         </div>
-        <div class="certificate-card reveal">
-          <img src="images/certificates/certificate2.jpeg" alt="IT Exhibition Certificate" class="certificate-image" />
+        <div class="certificate-card reveal delay-1">
+          <div class="cert-image-wrapper">
+            <img src="images/certificates/certificate2.jpeg" alt="IT Exhibition Certificate" class="certificate-image lightbox-trigger" />
+            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
           <h3>IT Exhibition</h3>
-          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">3rd Talent Festival 2023 - GCU</p>
+          <p class="cert-meta">3rd Talent Festival 2023 - GCU</p>
         </div>
-        <div class="certificate-card reveal">
-          <img src="images/certificates/certificate3.jpeg" alt="FEM Know Your Rights Workshop Certificate" class="certificate-image" />
+        <div class="certificate-card reveal delay-2">
+          <div class="cert-image-wrapper">
+            <img src="images/certificates/certificate3.jpeg" alt="FEM Know Your Rights Workshop Certificate" class="certificate-image lightbox-trigger" />
+            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
           <h3>FEM Workshop</h3>
-          <p style="color: var(--text-muted, #a0aec0); font-size: 0.9rem; margin-top: 0.5rem;">Global UGRAD Pakistan</p>
+          <p class="cert-meta">Global UGRAD Pakistan</p>
         </div>
       </div>
     </div>
@@ -721,7 +592,10 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
-      <p>&copy; 2025 Iqra Rasheed Khan. All rights reserved.</p>
+      <div class="footer-text">
+        <p>&copy; 2026 Iqra Rasheed Khan</p>
+        <p>Designed & Developed using HTML, CSS & JavaScript.</p>
+      </div>
       <div class="footer-social">
         <a href="https://linkedin.com/in/iqra-rasheed-khan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
         <a href="https://github.com/iqra-rasheed-khan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>

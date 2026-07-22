@@ -8,6 +8,10 @@ document.addEventListener('DOMContentLoaded', () => {
   initGalleryUpload();
   initContactForm();
   initActiveNavLink();
+  initTyping();
+  initCounters();
+  initSkillBars();
+  initProjectSliders();
 });
 
 function initNavbar() {
@@ -382,4 +386,140 @@ function initActiveNavLink() {
   window.addEventListener('scroll', updateActiveLink, { passive: true });
   // Also run on load after images settle
   window.addEventListener('load', updateActiveLink);
+}
+
+
+function initTyping() {
+  const typedTextSpan = document.querySelector('.typed-text');
+  if (!typedTextSpan) return;
+  const textArray = ['Flutter Developer', 'Mobile App Developer', 'UI Designer'];
+  const typingDelay = 100;
+  const erasingDelay = 50;
+  const newTextDelay = 2000;
+  let textArrayIndex = 0;
+  let charIndex = 0;
+
+  function type() {
+    if (charIndex < textArray[textArrayIndex].length) {
+      typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+      charIndex++;
+      setTimeout(type, typingDelay);
+    } else {
+      setTimeout(erase, newTextDelay);
+    }
+  }
+
+  function erase() {
+    if (charIndex > 0) {
+      typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex - 1);
+      charIndex--;
+      setTimeout(erase, erasingDelay);
+    } else {
+      textArrayIndex++;
+      if (textArrayIndex >= textArray.length) textArrayIndex = 0;
+      setTimeout(type, typingDelay + 1100);
+    }
+  }
+
+  setTimeout(type, newTextDelay + 250);
+}
+
+function initCounters() {
+  const counters = document.querySelectorAll('.stat-number');
+  const speed = 200;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const counter = entry.target;
+        const target = +counter.getAttribute('data-target');
+        
+        const updateCount = () => {
+          const count = +counter.innerText;
+          const inc = target / speed;
+          
+          if (count < target) {
+            counter.innerText = Math.ceil(count + inc);
+            setTimeout(updateCount, 15);
+          } else {
+            counter.innerText = target;
+          }
+        };
+        
+        updateCount();
+        observer.unobserve(counter);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  counters.forEach(counter => observer.observe(counter));
+}
+
+function initSkillBars() {
+  const skillFills = document.querySelectorAll('.skill-progress-fill');
+  
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const fill = entry.target;
+        fill.style.width = fill.getAttribute('data-width');
+        observer.unobserve(fill);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  skillFills.forEach(fill => observer.observe(fill));
+}
+
+function initProjectSliders() {
+  const sliders = document.querySelectorAll('.project-slider-container');
+  
+  sliders.forEach(container => {
+    const slider = container.querySelector('.project-slider');
+    const images = slider.querySelectorAll('img');
+    const prevBtn = container.querySelector('.prev-btn');
+    const nextBtn = container.querySelector('.next-btn');
+    const dotsContainer = container.querySelector('.slider-dots');
+    
+    if (images.length <= 1) {
+      if (prevBtn) prevBtn.style.display = 'none';
+      if (nextBtn) nextBtn.style.display = 'none';
+      return;
+    }
+    
+    let currentIndex = 0;
+    
+    // Create dots
+    images.forEach((_, idx) => {
+      const dot = document.createElement('div');
+      dot.classList.add('slider-dot');
+      if (idx === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => goToSlide(idx));
+      dotsContainer.appendChild(dot);
+    });
+    
+    const dots = dotsContainer.querySelectorAll('.slider-dot');
+    
+    function goToSlide(index) {
+      images[currentIndex].classList.remove('active');
+      dots[currentIndex].classList.remove('active');
+      
+      currentIndex = index;
+      
+      images[currentIndex].classList.add('active');
+      dots[currentIndex].classList.add('active');
+    }
+    
+    prevBtn.addEventListener('click', () => {
+      let index = currentIndex - 1;
+      if (index < 0) index = images.length - 1;
+      goToSlide(index);
+    });
+    
+    nextBtn.addEventListener('click', () => {
+      let index = currentIndex + 1;
+      if (index >= images.length) index = 0;
+      goToSlide(index);
+    });
+  });
 }
