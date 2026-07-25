@@ -19,6 +19,7 @@
     <canvas id="particles"></canvas>
   </div>
   <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
 
   <nav class="navbar" id="navbar">
     <div class="nav-container">
@@ -47,21 +48,58 @@
       <div class="hero-orb hero-orb-1"></div>
       <div class="hero-orb hero-orb-2"></div>
     </div>
-    <div class="container hero-content">
-      <p class="hero-greeting animate-fade-up">Hello, I'm</p>
-      <h1 class="hero-name animate-fade-up delay-1">Iqra Rasheed Khan</h1>
-      <h2 class="hero-title animate-fade-up delay-2">
-        <span class="typed-text"></span><span class="cursor typing">&nbsp;</span>
-      </h2>
-      <p class="hero-tagline animate-fade-up delay-3">Building Modern Mobile Apps with Flutter</p>
-      <div class="hero-buttons animate-fade-up delay-4">
-        <a href="#contact" class="btn btn-primary">Contact Me</a>
-        <a href="Iqra_Rasheed_Khan_CV.pdf" download="Iqra_Rasheed_Khan_CV.pdf" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+    <div class="container hero-flex">
+      <div class="hero-content">
+        <div class="availability-badge animate-fade-up">
+          <span class="availability-dot"></span> Available for Freelance Projects
+        </div>
+        <p class="hero-greeting animate-fade-up">Hello, I'm</p>
+        <h1 class="hero-name animate-fade-up delay-1">Iqra Rasheed Khan</h1>
+        <h2 class="hero-title animate-fade-up delay-2">
+          <span class="typed-text"></span><span class="cursor typing">&nbsp;</span>
+        </h2>
+        <p class="hero-tagline animate-fade-up delay-3">Building Modern Mobile Apps with Flutter</p>
+        <div class="hero-buttons animate-fade-up delay-4">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="Iqra_Rasheed_Khan_CV.pdf" download="Iqra_Rasheed_Khan_CV.pdf" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+        </div>
+        <div class="hero-scroll animate-fade-up delay-5">
+          <a href="#about" aria-label="Scroll to about section">
+            <span class="scroll-line"></span>
+          </a>
+        </div>
       </div>
-      <div class="hero-scroll animate-fade-up delay-5">
-        <a href="#about" aria-label="Scroll to about section">
-          <span class="scroll-line"></span>
-        </a>
+      <div class="hero-3d-stage animate-fade-up delay-3" id="heroStage" aria-hidden="true">
+        <div class="hero-phone" id="heroPhone">
+          <div class="hero-phone-face">
+            <div class="hero-phone-notch"></div>
+            <div class="hero-phone-screen">
+              <div class="phone-topbar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="phone-card phone-card-1">
+                <i class="fab fa-flutter"></i>
+                <div class="phone-lines"><span></span><span></span></div>
+              </div>
+              <div class="phone-card phone-card-2">
+                <div class="phone-chart">
+                  <i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="phone-card phone-card-3">
+                <div class="phone-avatar"></div>
+                <div class="phone-lines"><span></span><span></span></div>
+              </div>
+              <div class="phone-navdots"><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="hero-phone-edge"></div>
+        </div>
+        <div class="hero-chip chip-dart"><i class="fas fa-code"></i> Dart</div>
+        <div class="hero-chip chip-firebase"><i class="fas fa-fire"></i> Firebase</div>
+        <div class="hero-chip chip-api"><i class="fas fa-plug"></i> REST API</div>
+        <div class="hero-ring hero-ring-1"></div>
+        <div class="hero-ring hero-ring-2"></div>
       </div>
     </div>
   </section>
@@ -77,7 +115,8 @@
         <div class="about-image reveal">
           <div class="about-profile-card">
             <div class="profile-img-container">
-              <img src="images/placeholder.jpg" alt="Iqra Rasheed Khan" onerror="this.src='https://via.placeholder.com/400x500/1e1e2f/fbbf24?text=Profile+Image'">
+              <!-- Placeholder illustration — replace src with your real photo, e.g. images/profile.jpg -->
+              <img src="images/profile-illustration.svg" alt="Iqra Rasheed Khan">
             </div>
             <div class="about-image-accent"></div>
           </div>
@@ -219,7 +258,7 @@
       <div class="featured-projects">
         <!-- Project 1: Bicoin -->
         <article class="featured-project-card reveal">
-          <div class="project-slider-container">
+          <div class="project-slider-container device-frame">
             <div class="project-slider" id="slider-bicoin">
               <img src="images/projects/Bicoin/project1.jpeg" alt="Bicoin - Splash Screen" class="active">
               <img src="images/projects/Bicoin/project2.jpeg" alt="Bicoin - Registration Flow">
@@ -248,16 +287,15 @@
               <span>REST API</span>
               <span>Crypto API</span>
             </div>
-            <div class="project-actions">
-              <a href="#" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
-              <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <div class="project-note">
+              <i class="fas fa-lock"></i> Internship project &mdash; source private, code available on request
             </div>
           </div>
         </article>
 
         <!-- Project 2: EeZee Tow -->
         <article class="featured-project-card reveal delay-2">
-          <div class="project-slider-container">
+          <div class="project-slider-container device-frame">
             <div class="project-slider" id="slider-eezee">
               <img src="images/projects/EeZee Tow/project13.jpeg" alt="EeZee Tow - Splash Screen" class="active">
               <img src="images/projects/EeZee Tow/project14.jpeg" alt="EeZee Tow - User Login">
@@ -280,9 +318,8 @@
               <span>Google Maps API</span>
               <span>Firebase</span>
             </div>
-            <div class="project-actions">
-              <a href="#" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
-              <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <div class="project-note">
+              <i class="fas fa-lock"></i> Internship project &mdash; source private, code available on request
             </div>
           </div>
         </article>
@@ -615,6 +652,11 @@
       <span class="lightbox-counter" id="lightboxCounter"></span>
     </div>
   </div>
+
+  <a href="https://wa.me/923116799414" target="_blank" rel="noopener noreferrer" class="float-cta" id="floatCta" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="float-cta-text">Let's build something</span>
+  </a>
 
   <script src="script.js"></script>
 </body>

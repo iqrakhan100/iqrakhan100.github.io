@@ -1,0 +1,89 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1033"/>
+      <stop offset="55%" stop-color="#0d0d1e"/>
+      <stop offset="100%" stop-color="#081018"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="170" r="220" fill="url(#glow)"/>
+
+  <!-- decorative grid dots -->
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="40" cy="60" r="2.5"/><circle cx="90" cy="40" r="2"/><circle cx="150" cy="70" r="2"/>
+    <circle cx="330" cy="50" r="2.5"/><circle cx="360" cy="110" r="2"/><circle cx="30" cy="200" r="2"/>
+    <circle cx="370" cy="220" r="2.5"/><circle cx="360" cy="420" r="2"/><circle cx="35" cy="440" r="2.5"/>
+    <circle cx="40" cy="380" r="2"/>
+  </g>
+
+  <!-- floating code brackets -->
+  <text x="52" y="150" font-family="monospace" font-size="34" fill="#67e8f9" opacity="0.5">&lt;/&gt;</text>
+  <text x="300" y="380" font-family="monospace" font-size="30" fill="#e9d5ff" opacity="0.45">{ }</text>
+
+  <!-- orbit rings -->
+  <ellipse cx="200" cy="230" rx="130" ry="130" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.35"/>
+  <ellipse cx="200" cy="230" rx="98" ry="98" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.25"/>
+
+  <!-- device silhouette (phone) -->
+  <g transform="translate(200,235)">
+    <rect x="-58" y="-105" width="116" height="210" rx="24" fill="#12122a" stroke="url(#accent)" stroke-width="2.5"/>
+    <rect x="-48" y="-92" width="96" height="184" rx="14" fill="#0a0a18"/>
+    <rect x="-16" y="-100" width="32" height="7" rx="3.5" fill="#050510"/>
+
+    <!-- screen content: abstract app UI -->
+    <rect x="-40" y="-80" width="80" height="10" rx="5" fill="url(#accent2)" opacity="0.9"/>
+    <rect x="-40" y="-58" width="80" height="34" rx="10" fill="#ffffff" opacity="0.06"/>
+    <circle cx="-24" cy="-41" r="10" fill="url(#accent)"/>
+    <rect x="-8" y="-46" width="40" height="6" rx="3" fill="#ffffff" opacity="0.25"/>
+    <rect x="-8" y="-34" width="26" height="5" rx="2.5" fill="#ffffff" opacity="0.14"/>
+
+    <rect x="-40" y="-14" width="80" height="46" rx="10" fill="#ffffff" opacity="0.06"/>
+    <g transform="translate(-32,26)">
+      <rect x="0" y="-14" width="8" height="14" rx="2" fill="url(#accent)" opacity="0.8"/>
+      <rect x="12" y="-24" width="8" height="24" rx="2" fill="url(#accent)" opacity="0.9"/>
+      <rect x="24" y="-10" width="8" height="10" rx="2" fill="url(#accent)" opacity="0.7"/>
+      <rect x="36" y="-30" width="8" height="30" rx="2" fill="url(#accent)"/>
+      <rect x="48" y="-18" width="8" height="18" rx="2" fill="url(#accent)" opacity="0.85"/>
+      <rect x="60" y="-8" width="8" height="8" rx="2" fill="url(#accent)" opacity="0.6"/>
+    </g>
+
+    <rect x="-40" y="66" width="80" height="14" rx="7" fill="#ffffff" opacity="0.06"/>
+    <circle cx="-30" cy="73" r="4" fill="#34d399"/>
+  </g>
+
+  <!-- floating tech chips -->
+  <g filter="url(#soft)" opacity="0.5">
+    <rect x="30" y="150" width="70" height="30" rx="15" fill="#7c3aed"/>
+    <rect x="290" y="290" width="80" height="30" rx="15" fill="#06b6d4"/>
+  </g>
+  <g font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">
+    <rect x="30" y="150" width="70" height="30" rx="15" fill="none" stroke="url(#accent)" stroke-width="1.4"/>
+    <text x="45" y="169">Dart</text>
+    <rect x="290" y="290" width="80" height="30" rx="15" fill="none" stroke="url(#accent2)" stroke-width="1.4"/>
+    <text x="303" y="309">Flutter</text>
+  </g>
+
+  <!-- monogram badge -->
+  <g transform="translate(200,430)">
+    <circle cx="0" cy="0" r="34" fill="#0d0d1e" stroke="url(#accent)" stroke-width="2"/>
+    <text x="0" y="9" font-family="'Syne', sans-serif" font-size="26" font-weight="800" text-anchor="middle" fill="url(#accent)">IK</text>
+  </g>
+</svg>

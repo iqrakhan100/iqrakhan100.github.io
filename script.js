@@ -12,6 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initCounters();
   initSkillBars();
   initProjectSliders();
+  initHero3D();
+  initTiltCards();
+  initMagneticGlow();
 });
 
 function initNavbar() {
@@ -520,6 +523,96 @@ function initProjectSliders() {
       let index = currentIndex + 1;
       if (index >= images.length) index = 0;
       goToSlide(index);
+    });
+  });
+}
+
+/* =========================================
+   3D UPGRADE — hero device + tilt cards
+   ========================================= */
+
+function initHero3D() {
+  const stage = document.getElementById('heroStage');
+  const phone = document.getElementById('heroPhone');
+  if (!stage || !phone) return;
+
+  const fine = window.matchMedia('(pointer: fine)').matches;
+  if (!fine) return;
+
+  let targetX = -18, targetY = 6;
+  let currentX = -18, currentY = 6;
+
+  stage.addEventListener('mousemove', (e) => {
+    const rect = stage.getBoundingClientRect();
+    const px = (e.clientX - rect.left) / rect.width;   // 0 -> 1
+    const py = (e.clientY - rect.top) / rect.height;    // 0 -> 1
+    targetY = -18 + (px - 0.5) * 34;   // rotateY range
+    targetX = 6 - (py - 0.5) * 26;     // rotateX range
+  });
+
+  stage.addEventListener('mouseleave', () => {
+    targetX = 6;
+    targetY = -18;
+  });
+
+  function animate() {
+    currentX += (targetX - currentX) * 0.06;
+    currentY += (targetY - currentY) * 0.06;
+    phone.style.transform = `rotateX(${currentX}deg) rotateY(${currentY}deg)`;
+    requestAnimationFrame(animate);
+  }
+  animate();
+}
+
+function initTiltCards() {
+  if (!window.matchMedia('(pointer: fine)').matches) return;
+
+  const selector = '.skill-card, .featured-project-card, .certificate-card, .gallery-item, .about-profile-card';
+  const cards = document.querySelectorAll(selector);
+
+  cards.forEach((card) => {
+    card.classList.add('tilt-3d');
+    let rafId = null;
+
+    card.addEventListener('mouseenter', () => {
+      card.style.transition = 'transform 0.08s linear';
+    });
+
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const px = (e.clientX - rect.left) / rect.width;
+      const py = (e.clientY - rect.top) / rect.height;
+      const rotateY = (px - 0.5) * 14;
+      const rotateX = (0.5 - py) * 14;
+
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+      });
+    });
+
+    card.addEventListener('mouseleave', () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      card.style.transition = 'transform 0.5s cubic-bezier(0.25, 1, 0.5, 1)';
+      card.style.transform = '';
+    });
+  });
+}
+
+function initMagneticGlow() {
+  if (!window.matchMedia('(pointer: fine)').matches) return;
+
+  const targets = document.querySelectorAll('.btn-primary, .btn-outline, .float-cta');
+
+  targets.forEach((el) => {
+    const glow = document.createElement('span');
+    glow.className = 'btn-magnet-glow';
+    el.appendChild(glow);
+
+    el.addEventListener('mousemove', (e) => {
+      const rect = el.getBoundingClientRect();
+      glow.style.left = (e.clientX - rect.left) + 'px';
+      glow.style.top = (e.clientY - rect.top) + 'px';
     });
   });
 }
